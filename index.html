@@ -1,0 +1,756 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Авто Стайл — автосервис, мойка, шиномонтаж, автозапчасти в ЗАО</title>
+  <meta name="description" content="Техцентр «Авто Стайл» в ЗАО (Москва, ул. Рябиновая, д. 9, стр. 2). Ремонт и обслуживание автомобилей всех марок, сход-развал, шиномонтаж R13–R22, автомойка и автозапчасти. Ежедневно с 10:00 до 22:00. Тел.: 8 (915) 006-71-76." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Montserrat:wght@600;700;800;900&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body id="top">
+
+  <!-- Sticky Header -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="#top" class="brand" aria-label="Авто Стайл — на главную">
+        <span class="brand-mark" aria-hidden="true">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"/>
+          </svg>
+        </span>
+        <span class="brand-text">
+          <span class="brand-name">АВТО СТАЙЛ</span>
+          <span class="brand-sub">Ремонт любой сложности</span>
+        </span>
+      </a>
+
+      <nav class="main-nav" aria-label="Основная навигация">
+        <a href="#about">О нас</a>
+        <a href="#services">Услуги</a>
+        <a href="#tires">Шиномонтаж</a>
+        <a href="#wash">Мойка</a>
+        <a href="#parts">Автозапчасти</a>
+        <a href="#promos">Акции</a>
+        <a href="#contacts">Контакты</a>
+      </nav>
+
+      <div class="header-actions">
+        <a href="tel:+79150067176" class="header-phone">8 (915) 006-71-76</a>
+        <button type="button" class="btn btn-primary btn-sm" data-open-modal data-modal-title="Запись на сервис">Записаться</button>
+        <button type="button" class="burger" id="burger-btn" aria-label="Открыть меню" aria-expanded="false" aria-controls="mobile-menu">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
+            <path d="M4 7h16M4 12h16M4 17h16"/>
+          </svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Mobile Navigation Drawer -->
+  <div class="mobile-menu" id="mobile-menu" role="dialog" aria-label="Мобильное меню">
+    <a href="#about">О нас</a>
+    <a href="#services">Услуги и цены</a>
+    <a href="#tires">Шиномонтаж R13–R22</a>
+    <a href="#wash">Автомойка</a>
+    <a href="#parts">Автозапчасти и VIN</a>
+    <a href="#promos">Акции и скидки</a>
+    <a href="#contacts">Контакты</a>
+    <div class="mobile-menu-footer">
+      <a href="tel:+79150067176" class="btn btn-ghost" style="width:100%;">Позвонить: 8 (915) 006-71-76</a>
+      <button type="button" class="btn btn-primary" style="width:100%;" data-open-modal data-modal-title="Запись на сервис">Записаться на сервис</button>
+    </div>
+  </div>
+
+  <main>
+    <!-- Hero Section -->
+    <section class="hero">
+      <div class="hero-media" aria-hidden="true">
+        <img src="assets/img/hero-bay.jpg" alt="" />
+      </div>
+      <div class="hero-overlay" aria-hidden="true"></div>
+
+      <div class="container hero-content">
+        <div class="hero-pill">
+          <span class="hero-dot" aria-hidden="true"></span>
+          <span>Москва, ул. Рябиновая, д. 9, стр. 2 · Ежедневно 10:00–22:00</span>
+        </div>
+
+        <h1 class="hero-title">Авто Стайл — ремонт любой сложности</h1>
+        <p class="hero-subtitle">Автосервис · Шиномонтаж · Мойка · Автозапчасти</p>
+        <p class="hero-desc">Ремонт и техническое обслуживание для вашего автомобиля. Круглосуточное обслуживание временно приостановлено.</p>
+
+        <div class="hero-actions">
+          <button type="button" class="btn btn-primary" data-open-modal data-modal-title="Запись на сервис">Записаться на сервис</button>
+          <a href="#services" class="btn btn-outline">Услуги и цены</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4 Service Cards + Trust Strip -->
+    <section class="directions-section" id="directions">
+      <div class="container">
+        <div class="eyebrow">
+          <span class="eyebrow-red">Наши услуги</span>
+          <span class="eyebrow-sep">/</span>
+          <span class="eyebrow-light">Автосервис в Москве</span>
+        </div>
+
+        <div class="directions-grid">
+          <a href="#services" class="dir-card">
+            <div class="dir-card-img">
+              <img src="assets/img/service-repair.jpg" alt="Слесарный ремонт и ТО" loading="lazy" />
+            </div>
+            <div class="dir-card-body">
+              <span class="dir-card-title">Слесарный ремонт и ТО</span>
+              <span class="dir-card-arrow" aria-hidden="true">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m9 18 6-6-6-6"/></svg>
+              </span>
+            </div>
+          </a>
+
+          <a href="#tires" class="dir-card">
+            <div class="dir-card-img">
+              <img src="assets/img/service-tires.jpg" alt="Шиномонтаж R13–R22" loading="lazy" />
+            </div>
+            <div class="dir-card-body">
+              <span class="dir-card-title">Шиномонтаж R13–R22</span>
+              <span class="dir-card-arrow" aria-hidden="true">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m9 18 6-6-6-6"/></svg>
+              </span>
+            </div>
+          </a>
+
+          <a href="#wash" class="dir-card">
+            <div class="dir-card-img">
+              <img src="assets/img/service-wash.jpg" alt="Автомойка и детейлинг" loading="lazy" />
+            </div>
+            <div class="dir-card-body">
+              <span class="dir-card-title">Автомойка и детейлинг</span>
+              <span class="dir-card-arrow" aria-hidden="true">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m9 18 6-6-6-6"/></svg>
+              </span>
+            </div>
+          </a>
+
+          <a href="#parts" class="dir-card">
+            <div class="dir-card-img">
+              <img src="assets/img/service-parts.jpg" alt="Автозапчасти в наличии" loading="lazy" />
+            </div>
+            <div class="dir-card-body">
+              <span class="dir-card-title">Автозапчасти в наличии</span>
+              <span class="dir-card-arrow" aria-hidden="true">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m9 18 6-6-6-6"/></svg>
+              </span>
+            </div>
+          </a>
+        </div>
+      </div>
+
+      <div class="trust-strip">
+        <div class="container trust-row">
+          <div class="trust-item">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M19 17h2c.6 0 1-.4 1-1v-3c0-.9-.7-1.7-1.5-1.9L18 10l-2.3-4.6A2 2 0 0 0 13.9 4H10a2 2 0 0 0-1.8 1.4L6 10l-2.5 1.1C2.7 11.3 2 12.1 2 13v3c0 .6.4 1 1 1h2"/><circle cx="7" cy="17" r="2"/><circle cx="17" cy="17" r="2"/></svg>
+            <span>Мультибренд</span>
+          </div>
+          <div class="trust-item">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="m14.5 9.5-5 5"/><path d="M12 3v3M12 18v3M3 12h3M18 12h3"/></svg>
+            <span>Сход-развал</span>
+          </div>
+          <div class="trust-item">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"/></svg>
+            <span>Карданный вал</span>
+          </div>
+          <div class="trust-item">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M16.75 12h3.632a1 1 0 0 1 .894 1.447l-2.034 4.069a1 1 0 0 1-1.708.134l-2.124-2.97"/><path d="M17.106 9.053a1 1 0 0 1 .447 1.341l-3.106 6.211a1 1 0 0 1-1.342.447L3.61 12.3a2.92 2.92 0 0 1-1.3-3.91L3.69 5.6a2.92 2.92 0 0 1 3.92-1.3z"/><path d="M2 19h3.76a2 2 0 0 0 1.8-1.1L9 15"/></svg>
+            <span>Камеры в ремзоне</span>
+          </div>
+          <div class="trust-item">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="m9 12 2 2 4-4"/></svg>
+            <span>Гарантия</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="section" id="about">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <div class="eyebrow">
+              <span class="eyebrow-red">О нас</span>
+              <span class="eyebrow-sep">/</span>
+              <span class="eyebrow-light">Автосервис в ЗАО</span>
+            </div>
+            <h2 class="section-title">Техцентр «Авто Стайл» на Можайском шоссе</h2>
+          </div>
+        </div>
+
+        <div class="about-grid">
+          <div class="about-copy">
+            <p>
+              Автосервис «Авто Стайл» в ЗАО (вблизи Можайского шоссе, по адресу: г. Москва, ул. Рябиновая, д. 9, стр. 2). Техцентр работает 7 дней в неделю, без перерывов и праздников, с 10:00 до 22:00.
+            </p>
+            <p>
+              Не важно, с какой проблемой вы приехали к нам — поменять лампочку или сделать капремонт двигателя, впервые или обслуживаетесь уже продолжительное время — все работы будут выполнены на высшем уровне. До и после ремонта обязательно проводится диагностика автомобиля, даются рекомендации по ремонту или обслуживанию, проводится оценка стоимости ремонта и запчастей.
+            </p>
+            <div class="about-highlight">
+              «Мы не „накручиваем“ и не „разводим“ наших клиентов. Наш техцентр зарабатывает себе репутацию качественным и недорогим ремонтом автомобилей».
+            </div>
+            <p>
+              Наша цель — довольные клиенты, которые приезжают к нам только на плановое ТО и сезонный шиномонтаж. При сервисе работает магазин автозапчастей, что позволяет сэкономить ваше время и деньги. На все работы даётся гарантия.
+            </p>
+          </div>
+
+          <div class="about-features">
+            <div class="feat-box">
+              <div class="feat-icon" aria-hidden="true">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M17 8h1a4 4 0 1 1 0 8h-1"/><path d="M3 8h14v9a4 4 0 0 1-4 4H7a4 4 0 0 1-4-4Z"/><path d="M6 2v3M10 2v3M14 2v3"/></svg>
+              </div>
+              <div>
+                <h3>Комфортная клиентская зона</h3>
+                <p>Вы можете посмотреть телевизор, угоститься горячим кофе или чаем и через камеры наблюдать за ремонтом вашего автомобиля.</p>
+              </div>
+            </div>
+
+            <div class="feat-box">
+              <div class="feat-icon" aria-hidden="true">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="m9 12 2 2 4-4"/></svg>
+              </div>
+              <div>
+                <h3>Диагностика до и после ремонта</h3>
+                <p>Обязательная проверка автомобиля, рекомендации и предварительная оценка стоимости работ и запчастей.</p>
+              </div>
+            </div>
+
+            <div class="feat-box">
+              <div class="feat-icon" aria-hidden="true">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><rect x="2" y="5" width="20" height="14" rx="2"/><path d="M2 10h20"/></svg>
+              </div>
+              <div>
+                <h3>Скидки постоянным клиентам</h3>
+                <p>Гибкая система скидок, карты клиента и акция «Приведи друга» — скидка на ремонт и вам, и вашему другу.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="brands-wrap">
+          <div class="brands-head">
+            <h3>Мультибренд: мы ремонтируем автомобили всех марок</h3>
+            <span class="note-inline">Наиболее популярные из них</span>
+          </div>
+          <div class="brands-list">
+            <span class="brand-chip">Audi</span>
+            <span class="brand-chip">BMW</span>
+            <span class="brand-chip">Cadillac</span>
+            <span class="brand-chip">Chery</span>
+            <span class="brand-chip">Chevrolet</span>
+            <span class="brand-chip">Chrysler</span>
+            <span class="brand-chip">Citroen</span>
+            <span class="brand-chip">Daewoo</span>
+            <span class="brand-chip">Dodge</span>
+            <span class="brand-chip">Fiat</span>
+            <span class="brand-chip">Ford</span>
+            <span class="brand-chip">Great Wall</span>
+            <span class="brand-chip">Honda</span>
+            <span class="brand-chip">Hyundai</span>
+            <span class="brand-chip">Infiniti</span>
+            <span class="brand-chip">Jaguar</span>
+            <span class="brand-chip">Jeep</span>
+            <span class="brand-chip">Kia</span>
+            <span class="brand-chip">Land Rover</span>
+            <span class="brand-chip">Lexus</span>
+            <span class="brand-chip">Lifan</span>
+            <span class="brand-chip">Mazda</span>
+            <span class="brand-chip">Mercedes-Benz</span>
+            <span class="brand-chip">Mini</span>
+            <span class="brand-chip">Mitsubishi</span>
+            <span class="brand-chip">Nissan</span>
+            <span class="brand-chip">Opel</span>
+            <span class="brand-chip">Peugeot</span>
+            <span class="brand-chip">Porsche</span>
+            <span class="brand-chip">Renault</span>
+            <span class="brand-chip">Saab</span>
+            <span class="brand-chip">SEAT</span>
+            <span class="brand-chip">Skoda</span>
+            <span class="brand-chip">SsangYong</span>
+            <span class="brand-chip">Subaru</span>
+            <span class="brand-chip">Suzuki</span>
+            <span class="brand-chip">Toyota</span>
+            <span class="brand-chip">Volkswagen</span>
+            <span class="brand-chip">Volvo</span>
+            <span class="brand-chip">ВАЗ</span>
+            <span class="brand-chip">ГАЗ</span>
+            <span class="brand-chip">ЗАЗ</span>
+            <span class="brand-chip">ТагАЗ</span>
+            <span class="brand-chip">УАЗ</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Services & Prices -->
+    <section class="section section-alt" id="services">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <div class="eyebrow">
+              <span class="eyebrow-red">Ремонт автомобилей</span>
+              <span class="eyebrow-sep">/</span>
+              <span class="eyebrow-light">Услуги и цены</span>
+            </div>
+            <h2 class="section-title">Услуги и обслуживание всех марок</h2>
+            <p class="section-subtitle">Полный перечень слесарных работ, диагностики, ремонта карданных валов и сход-развала на Можайском шоссе в ЗАО.</p>
+          </div>
+          <a href="tel:+79150067176" class="btn btn-ghost btn-sm">Уточнить цену: 8 (915) 006-71-76</a>
+        </div>
+
+        <div class="price-cards-grid">
+          <div class="price-card">
+            <span class="price-card-tag">Стенд</span>
+            <h3>Сход-развал (развал-схождение)</h3>
+            <div class="price-rows">
+              <div class="price-row">
+                <span>Одна ось</span>
+                <strong>от 3 000 ₽</strong>
+              </div>
+              <div class="price-row">
+                <span>Две оси</span>
+                <strong>4 000 ₽</strong>
+              </div>
+            </div>
+          </div>
+
+          <div class="price-card">
+            <span class="price-card-tag">Партнёрское направление</span>
+            <h3>Ремонт карданного вала</h3>
+            <div class="price-rows">
+              <div class="price-row">
+                <span>Дефектовка и покраска</span>
+                <strong>бесплатно</strong>
+              </div>
+              <div class="price-row">
+                <span>Балансировка (легковые / микроавтобусы)</span>
+                <strong>от 2 500 ₽</strong>
+              </div>
+              <div class="price-row">
+                <span>Замена крестовины / подвесного подшипника</span>
+                <strong>от 1 000 ₽</strong>
+              </div>
+            </div>
+          </div>
+
+          <div class="price-card">
+            <span class="price-card-tag">Дополнительно</span>
+            <h3>Сопутствующие услуги</h3>
+            <div class="extra-services-tags">
+              <span class="extra-tag">Аргоновая сварка</span>
+              <span class="extra-tag">Предпродажная подготовка</span>
+              <span class="extra-tag">Помощь в покупке автомобиля</span>
+              <span class="extra-tag">Выезд автомастера на место ремонта</span>
+              <span class="extra-tag">Техосмотр</span>
+              <span class="extra-tag">Страхование</span>
+              <span class="extra-tag">Сезонное хранение резины</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- 12-Category Interactive Catalog -->
+        <div class="catalog-box">
+          <div class="catalog-toolbar">
+            <h3>Каталог работ по направлениям (12 разделов)</h3>
+            <div class="search-input-wrap">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg>
+              <input id="cat-search" type="search" class="search-input" placeholder="Поиск услуги (например, ГРМ, колодки)..." aria-label="Поиск по услугам" />
+            </div>
+          </div>
+
+          <div class="cat-tabs" id="cat-tabs" role="tablist" aria-label="Категории ремонта"></div>
+          <div class="cat-grid" id="cat-grid"></div>
+
+          <div class="catalog-foot">
+            <span class="note-inline">Стоимость слесарных работ уточняйте по телефону <a href="tel:+79150067176" style="color:#fff;font-weight:600;">8 (915) 006-71-76</a>.</span>
+            <button type="button" class="btn btn-primary btn-sm" data-open-modal data-modal-title="Запись на слесарный ремонт">Записаться на диагностику / ремонт</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Tire Fitting Section -->
+    <section class="section" id="tires">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <div class="eyebrow">
+              <span class="eyebrow-red">Шиномонтаж</span>
+              <span class="eyebrow-sep">/</span>
+              <span class="eyebrow-light">R13–R22 · RunFlat</span>
+            </div>
+            <h2 class="section-title">Шиномонтаж на Можайке в ЗАО</h2>
+            <p class="section-subtitle">
+              Запись в удобное для вас время без очередей и долгого ожидания. Переобувка легковых автомобилей, внедорожников, кроссоверов и минивэнов, ремонт порезов, низкий профиль, RunFlat и сезонное хранение резины. Скидка посетителям сайта — 10%.
+            </p>
+          </div>
+        </div>
+
+        <div class="tires-tabs" role="tablist" aria-label="Тип автомобиля">
+          <button type="button" class="tire-tab is-active" data-tire-type="car">Легковые (R13–R20)</button>
+          <button type="button" class="tire-tab" data-tire-type="suv">Минивэн / Кроссовер / Внедорожник (R15–R22)</button>
+        </div>
+
+        <div class="table-wrap" id="tire-table-wrap"></div>
+        <p class="note-inline" style="margin-top:12px;">
+          На сайте указано: «Стоимость указана за 1 колесо». * При низкопрофильной резине, RunFlat +30% к стоимости!
+        </p>
+
+        <div class="tires-lower">
+          <div class="calc-card">
+            <h3>Быстрый расчёт по таблице</h3>
+            <p class="note-inline">Выберите радиус и отметьте нужные параметры:</p>
+            <div class="calc-radii" id="calc-radii"></div>
+            <div class="calc-checks">
+              <label class="check-pill">
+                <input type="checkbox" id="calc-runflat" />
+                <span>RunFlat / низкий профиль (+30%)</span>
+              </label>
+              <label class="check-pill">
+                <input type="checkbox" id="calc-discount" checked />
+                <span>Скидка посетителям сайта (−10%)</span>
+              </label>
+            </div>
+            <div class="calc-result">
+              <div>
+                <div class="note-inline">Расчётный итог (комплекс):</div>
+                <div class="calc-total" id="calc-total">2 970 ₽</div>
+                <div class="calc-note" id="calc-breakdown"></div>
+              </div>
+              <button type="button" class="btn btn-primary btn-sm" id="calc-book-btn">Записаться</button>
+            </div>
+          </div>
+
+          <div class="tire-extras-card">
+            <h3>Дополнительные работы</h3>
+            <p class="note-inline">Шиномонтаж, балансировка, ремонт дисков</p>
+            <div class="extras-list">
+              <div class="extras-item">
+                <span>Установка жгута</span>
+                <strong>1 000 ₽</strong>
+              </div>
+              <div class="extras-item">
+                <span>Ремонт колеса, установка кордовой латки</span>
+                <strong>от 2 300 до 3 500 ₽</strong>
+              </div>
+              <div class="extras-item">
+                <span>Замена вентиля</span>
+                <strong>200 ₽/шт.</strong>
+              </div>
+              <div class="extras-item">
+                <span>Обработка бортовым герметиком</span>
+                <strong>200 ₽/шт.</strong>
+              </div>
+              <div class="extras-item">
+                <span>Механическая чистка колёсных дисков</span>
+                <strong>500 ₽/шт.</strong>
+              </div>
+              <div class="extras-item">
+                <span>Сезонное хранение резины</span>
+                <strong>уточняйте по тел.</strong>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Car Wash Section -->
+    <section class="section section-alt" id="wash">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <div class="eyebrow">
+              <span class="eyebrow-red">Автомойка</span>
+              <span class="eyebrow-sep">/</span>
+              <span class="eyebrow-light">Детейлинг и уход</span>
+            </div>
+            <h2 class="section-title">Мойка автомобиля в ЗАО</h2>
+            <p class="section-subtitle">По всем вопросам можно связаться по телефону 8 (915) 006-71-76.</p>
+          </div>
+          <button type="button" class="btn btn-primary btn-sm" data-open-modal data-modal-title="Запись на автомойку">Записаться на мойку</button>
+        </div>
+
+        <div class="wash-grid">
+          <div class="wash-price-card">
+            <strong>от 900 ₽</strong>
+            <span>Мойка ДВС</span>
+          </div>
+          <div class="wash-price-card">
+            <strong>от 1 000 ₽</strong>
+            <span>Мойка днища автомобиля</span>
+          </div>
+          <div class="wash-price-card">
+            <strong>от 5 000 ₽</strong>
+            <span>Химчистка салона автомобиля</span>
+          </div>
+        </div>
+
+        <div class="wash-services-bar">
+          <span class="wash-pill">Комплексная мойка</span>
+          <span class="wash-pill">Нано-мойка</span>
+          <span class="wash-pill">Полировка автомобиля</span>
+          <span class="wash-pill">Твёрдый воск</span>
+          <span class="wash-pill">Покрытие кузова жидким стеклом</span>
+          <span class="wash-pill">Керамическое покрытие кузова</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- Parts & VIN Section -->
+    <section class="section" id="parts">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <div class="eyebrow">
+              <span class="eyebrow-red">Автозапчасти</span>
+              <span class="eyebrow-sep">/</span>
+              <span class="eyebrow-light">В наличии и на заказ</span>
+            </div>
+            <h2 class="section-title">Автозапчасти в ЗАО при сервисе</h2>
+          </div>
+        </div>
+
+        <div class="parts-grid">
+          <div class="parts-info">
+            <div class="parts-brand-box">
+              <h3>В наличии при техцентре</h3>
+              <p>
+                Автозапчасти для японских автомобилей: <strong>Toyota, Lexus, Honda, Acura, Mitsubishi, Nissan</strong>.
+                Особенная специализация: <strong>Hyundai, Kia, Daewoo, Chevrolet</strong> — на марки этих автомобилей имеются запчасти в наличии.
+              </p>
+            </div>
+            <div class="parts-brand-box">
+              <h3>Под заказ и расходники</h3>
+              <p>
+                Автозапчасти под заказ на другие марки автомобилей. Масла, фильтры, свечи, детали ходовой и двигателя, а также зимняя резина по выгодным ценам. Предоставляется скидка на ремонт в нашем сервисе.
+              </p>
+            </div>
+          </div>
+
+          <div class="form-card">
+            <h3>Запрос на подбор запчастей по VIN</h3>
+            <p class="note-inline">Заполните форму — специалисты ответят вам в ближайшее время. Поля с * обязательны.</p>
+            <form id="vin-form" class="form-grid">
+              <div class="field">
+                <label for="vin-name">Имя *</label>
+                <input id="vin-name" type="text" required placeholder="Ваше имя" />
+              </div>
+              <div class="field">
+                <label for="vin-phone">Контактный телефон *</label>
+                <input id="vin-phone" type="tel" required placeholder="+7 (___) ___-__-__" />
+              </div>
+              <div class="field">
+                <label for="vin-car">Марка а/м *</label>
+                <input id="vin-car" type="text" required placeholder="Например, Hyundai Solaris" />
+              </div>
+              <div class="field">
+                <label for="vin-code">VIN код *</label>
+                <input id="vin-code" type="text" required placeholder="17 символов из СТС" />
+              </div>
+              <div class="field field-full">
+                <label for="vin-comment">Комментарии</label>
+                <textarea id="vin-comment" placeholder="Какие запчасти или расходники нужны"></textarea>
+              </div>
+              <div class="field field-full">
+                <button type="submit" class="btn btn-primary" style="width:100%;">Отправить</button>
+              </div>
+            </form>
+            <div id="vin-msg" class="form-msg" role="status"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Promotions Section -->
+    <section class="section section-alt" id="promos">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <div class="eyebrow">
+              <span class="eyebrow-red">Акции</span>
+              <span class="eyebrow-sep">/</span>
+              <span class="eyebrow-light">Скидки и условия</span>
+            </div>
+            <h2 class="section-title">Акции и скидки техцентра</h2>
+          </div>
+        </div>
+
+        <div class="promo-grid">
+          <div class="promo-card is-accent">
+            <div class="promo-value">0 ₽</div>
+            <h3>Бесплатная диагностика автомобиля</h3>
+            <p>Предоставляется бесплатно при последующем ремонте в техцентре «Авто Стайл».</p>
+            <p>Дополнительно для посетителей сайта действует <strong>скидка 10% на шиномонтаж</strong>, а также карты постоянного клиента и акция <strong>«Приведи друга»</strong>.</p>
+          </div>
+
+          <div class="promo-card">
+            <div class="promo-value">15–25%</div>
+            <h3>Льготные скидки</h3>
+            <ul>
+              <li>Ветеранам СВО — скидка 15%</li>
+              <li>Госслужащим — скидка 15%</li>
+              <li>Инвалидам — скидка до 25%</li>
+              <li>Вдовам ветеранов СВО — скидка до 25%</li>
+            </ul>
+            <p>* Максимальная скидка индивидуальна, варьируется от степени сложности ремонта.</p>
+          </div>
+
+          <div class="promo-card">
+            <div class="promo-value">−10%</div>
+            <h3>Праздничные акции</h3>
+            <ul>
+              <li>День рождения — 3 дня до и 3 дня после</li>
+              <li>С 20 по 25 февраля — мужчинам</li>
+              <li>С 05 по 10 марта — женщинам</li>
+              <li>С 1 по 10 мая — всем</li>
+              <li>С 1 по 10 января — всем</li>
+            </ul>
+            <p>* Скидка предоставляется только на услуги автосервиса и автомойки (на запчасти не распространяется).</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contacts & Map -->
+    <section class="section" id="contacts">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <div class="eyebrow">
+              <span class="eyebrow-red">Контакты</span>
+              <span class="eyebrow-sep">/</span>
+              <span class="eyebrow-light">Как нас найти</span>
+            </div>
+            <h2 class="section-title">Наши контакты</h2>
+          </div>
+        </div>
+
+        <div class="contacts-grid">
+          <div class="contacts-card">
+            <div class="contact-list">
+              <div class="contact-item">
+                <div class="contact-icon" aria-hidden="true">
+                  <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+                </div>
+                <div>
+                  <div class="contact-label">Телефон</div>
+                  <div class="contact-val"><a href="tel:+79150067176">8 (915) 006-71-76</a></div>
+                </div>
+              </div>
+
+              <div class="contact-item">
+                <div class="contact-icon" aria-hidden="true">
+                  <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg>
+                </div>
+                <div>
+                  <div class="contact-label">Адрес</div>
+                  <div class="contact-val">г. Москва, ул. Рябиновая, д. 9, стр. 2</div>
+                  <div class="note-inline" style="margin-top:4px;">ЗАО, Можайский район, вблизи Можайского шоссе (м. Кунцевская, Славянский бульвар, Молодёжная)</div>
+                </div>
+              </div>
+
+              <div class="contact-item">
+                <div class="contact-icon" aria-hidden="true">
+                  <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+                </div>
+                <div>
+                  <div class="contact-label">Режим работы</div>
+                  <div class="contact-val">Ежедневно с 10:00 до 22:00</div>
+                  <div class="note-inline" style="margin-top:4px;">Круглосуточное обслуживание временно приостановлено</div>
+                </div>
+              </div>
+
+              <div class="contact-item">
+                <div class="contact-icon" aria-hidden="true">
+                  <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><rect width="20" height="16" x="2" y="4" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg>
+                </div>
+                <div>
+                  <div class="contact-label">Электронная почта</div>
+                  <div class="contact-val"><a href="mailto:autostyle-mos@yandex.ru">autostyle-mos@yandex.ru</a></div>
+                </div>
+              </div>
+            </div>
+
+            <button type="button" class="btn btn-primary" style="width:100%;" data-open-modal data-modal-title="Запись в техцентр «Авто Стайл»">Записаться на обслуживание</button>
+          </div>
+
+          <div class="map-card">
+            <iframe
+              title="Карта проезда — Авто Стайл, ул. Рябиновая, д. 9, стр. 2"
+              src="https://yandex.ru/map-widget/v1/?lang=ru_RU&scroll=true&source=constructor-api&um=constructor%3Af801cd59ed7a71f251e9db16d7ac64eaa8cdfe6c569ba5218a2ba92167cd0fd1"
+              loading="lazy"
+              allowfullscreen
+            ></iframe>
+            <div class="map-bar">
+              <span>Москва, ул. Рябиновая, д. 9, стр. 2</span>
+              <a href="https://yandex.ru/maps/?text=Москва,+ул.+Рябиновая,+д.+9,+стр.+2" target="_blank" rel="noopener noreferrer">Открыть на Яндекс.Картах →</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div>© 2013–2026 Автотехцентр «Авто Стайл» · г. Москва, ул. Рябиновая, д. 9, стр. 2</div>
+      <div class="footer-links">
+        <a href="#about">О нас</a>
+        <a href="#services">Услуги</a>
+        <a href="#tires">Шиномонтаж</a>
+        <a href="#wash">Мойка</a>
+        <a href="#parts">Автозапчасти</a>
+        <a href="#promos">Акции</a>
+        <a href="#contacts">Контакты</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Booking Modal -->
+  <div class="modal-backdrop" id="booking-modal" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+    <div class="modal-panel">
+      <div class="modal-head">
+        <div>
+          <h3 id="modal-title">Запись на сервис</h3>
+          <p>ул. Рябиновая, д. 9, стр. 2 · ежедневно 10:00–22:00</p>
+        </div>
+        <button type="button" class="modal-close" id="modal-close" aria-label="Закрыть">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M18 6 6 18M6 6l12 12"/></svg>
+        </button>
+      </div>
+      <form class="modal-body" id="modal-form">
+        <div class="modal-context" id="modal-context" hidden></div>
+        <div class="field">
+          <label for="modal-name">Имя *</label>
+          <input id="modal-name" type="text" required placeholder="Ваше имя" />
+        </div>
+        <div class="field">
+          <label for="modal-phone">Контактный телефон *</label>
+          <input id="modal-phone" type="tel" required placeholder="+7 (___) ___-__-__" />
+        </div>
+        <div class="field">
+          <label for="modal-service">Услуга / комментарий</label>
+          <input id="modal-service" type="text" placeholder="Ремонт, диагностика, шиномонтаж, мойка..." />
+        </div>
+        <button type="submit" class="btn btn-primary" style="width:100%;">Отправить заявку (демо)</button>
+        <a href="tel:+79150067176" class="btn btn-ghost btn-sm" style="width:100%;">Позвонить напрямую: 8 (915) 006-71-76</a>
+        <div class="form-msg" id="modal-msg" role="status"></div>
+      </form>
+    </div>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
