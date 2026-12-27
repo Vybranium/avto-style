@@ -240,7 +240,7 @@
   };
 
   function formatRub(num) {
-    return num.toString().replace(/\B(?=(\d{3})+(?!\d))/g, " ") + " ₽";
+    return num.toString().replace(/\B(?=(\d{3})+(?!\d))/g, "\u00A0") + "\u00A0₽";
   }
 
   /* ---------------------------------------------------------

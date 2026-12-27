@@ -35,6 +35,8 @@ html {
   scroll-behavior: smooth;
   scroll-padding-top: calc(var(--header-h) + 16px);
   background: var(--bg);
+  overflow-x: clip;
+  max-width: 100%;
 }
 
 body {
@@ -45,7 +47,8 @@ body {
   font-size: 15px;
   line-height: 1.6;
   -webkit-font-smoothing: antialiased;
-  overflow-x: hidden;
+  overflow-x: clip;
+  max-width: 100%;
 }
 
 h1, h2, h3, h4, .font-display {
@@ -1601,7 +1604,7 @@ button {
   }
 }
 
-@media (max-width: 700px) {
+@media (max-width: 768px) {
   .tire-desktop-table {
     display: none;
   }
