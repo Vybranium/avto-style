@@ -358,13 +358,33 @@
       return `<tr><td>${row.name}</td>${tds}</tr>`;
     }).join("");
 
+    const mobileCards = data.radii.map((r, i) => `
+      <div class="tire-m-card">
+        <div class="tire-m-left">
+          <span class="tire-m-radius">R${r}</span>
+          <span class="tire-m-breakdown">
+            Съём ${data.rows[1].values[i]} ₽ · Монтаж ${data.rows[2].values[i]} ₽ · Баланс. ${data.rows[3].values[i]} ₽
+          </span>
+        </div>
+        <div class="tire-m-right">
+          <div class="tire-m-price">${formatRub(data.rows[0].values[i])}</div>
+          <div class="tire-m-label">Комплекс</div>
+        </div>
+      </div>
+    `).join("");
+
     tireTableWrap.innerHTML = `
-      <table class="price-table" aria-label="Стоимость шиномонтажа — ${data.label}">
-        <thead>
-          <tr><th>Вид работ</th>${headCells}</tr>
-        </thead>
-        <tbody>${bodyRows}</tbody>
-      </table>
+      <div class="tire-desktop-table">
+        <table class="price-table" aria-label="Стоимость шиномонтажа — ${data.label}">
+          <thead>
+            <tr><th>Вид работ</th>${headCells}</tr>
+          </thead>
+          <tbody>${bodyRows}</tbody>
+        </table>
+      </div>
+      <div class="tire-mobile-list" aria-label="Стоимость шиномонтажа — ${data.label}">
+        ${mobileCards}
+      </div>
     `;
   }
 
